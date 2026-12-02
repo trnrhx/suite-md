@@ -1,0 +1,83 @@
+/*
+ * suite-tokens.css — Vendored-first baseline for SUITE.md (v0.1)
+ *
+ * Bundle a local copy in each web-app / static-web project so offline PWAs and
+ * cold-start local apps render reliably. If using DESIGN.md, you can generate
+ * overrides via: npx @google/design.md export --format css-tailwind DESIGN.md
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces & Text */
+  --suite-bg: #faf9f6;
+  --suite-surface: #ffffff;
+  --suite-surface-raised: #f3f2ee;
+  --suite-text: #18181b;
+  --suite-text-muted: #63636b;
+  --suite-border: #e4e4e7;
+
+  /* Brand & Semantic Status */
+  --suite-accent: #2563eb;
+  --suite-accent-contrast: #ffffff;
+  --suite-success: #16a34a;
+  --suite-warn: #d97706;
+  --suite-danger: #dc2626;
+
+  /* Typography */
+  --suite-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --suite-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii, Spacing & Touch Floor */
+  --suite-radius-sm: 4px;
+  --suite-radius-md: 8px;
+  --suite-radius-lg: 12px;
+  --suite-space-sm: 8px;
+  --suite-space-md: 16px;
+  --suite-space-lg: 24px;
+  --suite-touch-min: 44px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --suite-bg: #121214;
+    --suite-surface: #1a1a1e;
+    --suite-surface-raised: #242429;
+    --suite-text: #f4f4f5;
+    --suite-text-muted: #a1a1aa;
+    --suite-border: #2e2e34;
+    --suite-accent: #60a5fa;
+    --suite-accent-contrast: #0b1220;
+    --suite-success: #4ade80;
+    --suite-warn: #fbbf24;
+    --suite-danger: #f87171;
+  }
+}
+
+:root[data-theme="dark"] {
+  --suite-bg: #121214;
+  --suite-surface: #1a1a1e;
+  --suite-surface-raised: #242429;
+  --suite-text: #f4f4f5;
+  --suite-text-muted: #a1a1aa;
+  --suite-border: #2e2e34;
+  --suite-accent: #60a5fa;
+  --suite-accent-contrast: #0b1220;
+  --suite-success: #4ade80;
+  --suite-warn: #fbbf24;
+  --suite-danger: #f87171;
+}
+
+:root[data-theme="light"] {
+  --suite-bg: #faf9f6;
+  --suite-surface: #ffffff;
+  --suite-surface-raised: #f3f2ee;
+  --suite-text: #18181b;
+  --suite-text-muted: #63636b;
+  --suite-border: #e4e4e7;
+  --suite-accent: #2563eb;
+  --suite-accent-contrast: #ffffff;
+  --suite-success: #16a34a;
+  --suite-warn: #d97706;
+  --suite-danger: #dc2626;
+}
